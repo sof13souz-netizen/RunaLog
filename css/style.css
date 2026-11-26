@@ -1,0 +1,263 @@
+/* Escreva o seu CSS aqui */
+*{
+    margin: 0;
+    text-decoration: none;
+    padding: 0;
+    border: 0;
+}
+
+:root{
+    --marrom-escuro: #24150D;
+    --marrom: #3B1F0F;
+    --marrom-medio: #704426;
+    --bege: #DCC09A;
+    --pergaminho: #F5EBDD;
+    --papel: #FFF9EF;
+    --dourado: #B58A54;
+    --texto: #382315
+}
+
+body{
+    color: var(--texto);
+    background-color: var(--pergaminho);
+    font-family: 'Crimson Pro', Georgia, serif;
+    font-size: 19px ;
+}
+
+.cabecalho{
+    min-height: 88px;
+    padding: 12px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: var(--marrom-escuro);
+    border-bottom: 3px solid var(--dourado);
+}
+
+.logo img {
+    width: 450px;
+    height: 450px;
+    object-fit: contain;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: var(--bege);
+    text-decoration: none;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+    gap: clamp(20px, 4vw, 55px);
+}
+
+.menu a {
+    padding: 10px 0;
+    color: var(--bege);
+    border-bottom: 2px solid transparent;
+}
+
+.menu a:hover{
+    color: white;
+    border-color: var(--dourado);
+}
+
+.botao-acesso{
+    padding: 13px 21px;
+    color: var(--marrom-escuro);
+    background: var(--bege);
+    border-radius: 1px solid var(--bege);
+    transition: 0,3s;
+}
+
+.botao-acesso:hover{
+    background-color: #B58A54;
+    color: #FFFFFF;
+}
+
+#inicio{
+    width: 100%;
+}
+
+.principal{
+    min-height: 550px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+}
+
+.principal-texto{
+    max-width: 650px;
+
+}
+
+.etiqueta{
+    color: #98643A;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.principal-texto h1{
+    margin: 20px 0;
+    color: #24150D;
+    font-size: 65px;
+    line-height: 1.1;
+}
+
+.principal-texto h1 spam{
+    color: #98643A;
+}
+
+.principal-texto p{
+    color: #513925;
+    font-size: 21px;
+    line-height: 1.5;
+}
+
+.selo{
+    position: absolute;
+    right: 8%;
+    bottom: 30px;
+    color: #704426;
+    text-align: right;
+}
+
+.selo span{
+    display: block;
+    font-size: 25px;
+    letter-spacing: 7px;
+}
+
+.selo small{
+    font-size: 14px;
+}
+
+.sobre{
+    padding: 65px 20px 35px;
+    text-align: center;
+    background-color: #FFF9EF;
+}
+
+#sobre h2{
+    margin: 15px 0;
+    color: #3B1F0F;
+    font-size: 40px;
+}
+
+#sobre p{
+    color: #704426;
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.cartao{
+    min-height: 280px;
+    padding: 30px;
+    background-color: #FFF9EF;
+    border: 1px solid #DCC09A;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(59,31,15,0.12);
+    transition: 0.3s;
+}
+
+.cartao:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(59,31,15,0.18);
+}
+
+.cartao h3 {
+    margin: 15px 0;
+    color: #3B1F0F;
+    font-size: 25px;
+}
+
+.cartao p {
+    color: #704426;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+#leis {
+    border-top: 5px solid #704426
+}
+
+#calculadora {
+    border-top: 5px solid #B58A54;
+}
+
+#assembleia {
+    border-top: 5px solid #3B1F0F
+}
+
+@media (max-width: 850px) {
+    .cabecalho {
+        padding: 0 4%
+    }
+
+    .menu {
+        gap:18px;
+    }
+
+    .recursos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .principal-texto h1 {
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 600px) {
+    .cabecalho {
+        height: auto;
+        min-height: 80px;
+        flex-wrap: wrap;
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+        padding: 12px 0;
+    }
+
+    .botao-acesso {
+        display: none;
+    }
+
+    .principal {
+        min-height: 500px;
+        padding: 55px 7%;
+    }
+
+    .principal-texto h1 {
+        font-size: 40px;
+    }
+
+    .principal-texto p {
+        font-size: 18px;
+    }
+
+    .selo {
+        display: none;
+    }
+
+    .recursos {
+        grid-template-columns: 1fr;
+        padding: 30px 7%;
+    }
+
+    #sobre h2 {
+        font-size: 30px;
+    }
+}
